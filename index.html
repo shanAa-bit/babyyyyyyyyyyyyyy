@@ -1,0 +1,522 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>April 2025 — Always Forever</title>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600&family=Inter:wght@300;400&display=swap" rel="stylesheet">
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+body{
+  font-family:'Inter',sans-serif;
+  background:linear-gradient(180deg,#140006,#000);
+  color:#fff;
+  overflow-x:hidden;
+}
+section{
+  min-height:100vh;
+  padding:12vh 8vw;
+  display:none;
+  flex-direction:column;
+  justify-content:center;
+  gap:22px;
+}
+section.active{display:flex}
+h1,h2{font-family:'Playfair Display',serif}
+h1{font-size:3rem}
+h2{font-size:2.3rem}
+.type{font-size:1.05rem;line-height:1.9;max-width:900px;white-space:pre-line}
+.btn{
+  margin-top:30px;
+  padding:12px 30px;
+  border:none;
+  border-radius:30px;
+  background:linear-gradient(135deg,#c62828,#2e7d32);
+  color:#fff;
+  font-size:0.95rem;
+  cursor:pointer;
+}
+.images{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(180px,1fr));
+  gap:14px;
+  margin-top:20px;
+}
+.images img{
+  width:100%;
+  border-radius:16px;
+  object-fit:cover;
+}
+.snowflake{
+  position:fixed;
+  top:-10px;
+  color:#fff;
+  opacity:0.7;
+  animation:fall linear infinite;
+  pointer-events:none;
+}
+@keyframes fall{to{transform:translateY(110vh)}}
+audio{display:none}
+</style>
+</head>
+<body>
+
+<audio id="music" loop>
+  <source src="piano.mp3" type="audio/mpeg">
+</audio>
+
+<section id="s0" class="active">
+<h1>April 2025 — Always Forever</h1>
+<p class="type" data-text="Before the year ends, I want you to remember that this year was like a space rocket under development.
+It burst, we rebuilt it, and it’s still in progress.
+But even then, we saw new things, felt new emotions, and achieved moments that once felt impossible.
+
+You are never alone, baby.
+Your man is right here — always with you.
+
+Here’s a small peek into the biggest and happiest moments of us this year."></p>
+<button class="btn" onclick="next(1)">Start the Journey</button>
+</section>
+
+<section id="s1">
+<h2>Chapter 1 — The Beginning</h2>
+<p class="type" data-text="I still remember the day I got on my knees and heard the most heartwarming and beautiful words.
+You and I met during the break in front of the college building, at the parking, where we found a little spot.
+
+Then I took the rose and got on my knees and proposed to you.
+In that split second, I heard your voice, your response,
+and in that moment I looked up at you — those eyes filled with so many emotions.
+
+And the YES was all.
+It marked our start, and a start in which we are building our future together."></p>
+<button class="btn" onclick="next(2)">Next</button>
+</section>
+
+<section id="s2">
+<h2>Chapter 2 — First Date</h2>
+<p class="type" data-text="Before the summer vacations, we went out for the first time on a date.
+Before the lengthy two-month vacations started, we decided to go out and spend time together.
+
+We went to our studying destination, Cafe Connections.
+You were in a blue kurti and I was in a dark green t-shirt.
+Seeing you in traditional wear was purely mesmerizing.
+
+We ate some food and then clicked pictures.
+Even while clicking pictures, I was looking at you and couldn’t take my eyes off you.
+
+When you told me to get closer while clicking pictures, I was very nervous.
+Then you took my hand, placed it around your waist, and told me I should do it properly.
+That’s when I felt confident, and the nervousness slowly faded away.
+
+It was a very needed and splendid day,
+just before we parted for two whole months."></p>
+<div class="images">
+<img src="img1.jpg"><img src="img2.jpg"><img src="img3.jpg"><img src="img4.jpg">
+</div>
+<button class="btn" onclick="next(3)">Next</button>
+</section>
+
+<section id="s3">
+<h2>Chapter 3 — Distance</h2>
+<p class="type" data-text="The summer vacations were long, and the distance wasn’t easy.
+We had many fights and many moments of missing each other beyond what words could express.
+It was bumpy, but that was the time when we held everything together,
+and our love grew more and more.
+
+Sending snaps — and a lot of snaps — made us feel present and close.
+Seeing my love getting more gorgeous every day,
+my jealousy couldn’t hold itself back.
+I wanted to see you in front of my eyes and hug you,
+but that couldn’t happen.
+
+We had late-night calls that went on for hours.
+We were there for each other.
+I sent you little videos, some of cycling,
+and our messages — all those texts —
+made us feel closer than ever before.
+
+We got to know each other more deeply,
+and we loved each other more than before.
+The days were tough,
+but even then, our love grew into an unbreakable bond of trust and togetherness."></p>
+<div class="images">
+<img src="snap1.jpg"><img src="snap2.jpg"><img src="snap3.jpg"><img src="snap4.jpg">
+</div>
+<button class="btn" onclick="next(4)">Next</button>
+</section>
+
+<section id="s4">
+<h2>Chapter 4 — Celebrating You</h2>
+<p class="type" data-text="Even when we couldn’t meet, I still wanted you to feel celebrated.
+Because even when we were not there physically,
+I would always celebrate you.
+
+At the almost end of our summer vacations,
+it was National Girlfriends Day.
+We couldn’t meet,
+but I wanted that moment to still feel special, precious, and celebrated.
+
+It was the first time I made an edit for you.
+We made sure we felt what we meant,
+and we truly enjoyed the day.
+
+After that, when we finally met,
+I gave you all the things I had prepared.
+And after you reached home,
+your snaps and the way you felt —
+that was all I ever wanted.
+
+It was never just one day.
+It is forever a moment of joy and happiness for us."></p>
+<button class="btn" onclick="next(5)">Next</button>
+</section>
+
+<section id="s5">
+<h2>Chapter 5 — Us Again</h2>
+<p class="type" data-text="When college opened again, we went back to the same café.
+It was after a long time,
+and we decided to go out and spend time together.
+It was very much awaited by us.
+
+We went to the café wearing matching fits —
+black uppers.
+It felt very nice and pleasant.
+
+We had food and dessert,
+then we clicked pictures and made videos.
+Some of those are my favourite to watch every day
+before going to sleep 🫣
+
+We hugged a lot,
+and our random moments were there —
+moments that are now our memories to cherish.
+
+We were the happiest.
+And we always will be."></p>
+<div class="images"><img src="cafe1.jpg"><img src="cafe2.jpg"></div>
+<button class="btn" onclick="next(6)">Next</button>
+</section>
+
+<section id="s6">
+<h2>Chapter 6 — Everyday Love</h2>
+<p class="type" data-text="This was our regular college time.
+
+We came to college and slowly got used to the OG thing —
+bunking.
+(Not a good thing, but we were forced to bunk because of our hefty lectures.)
+
+It was the time, baby,
+when we roamed around the college campus
+and tried all sorts of food we could,
+something different every day —
+but somehow always coming back to
+the same regular chilli cheese garlic sandwich
+that we found by mistake
+and then made it our daily menu.
+
+We roamed, made random snaps,
+clicked pictures,
+wore different outfits —
+and me going crazy over each one of your outfits.
+
+Us selecting outfits the night before college,
+then suddenly going into chaos mode
+because it didn’t look good to us —
+even though every outfit you wore
+looked the best, baby.
+
+And with each passing day,
+we learned more about us,
+grew more together,
+and our love grew even more."></p>
+<div class="images"><img src="day1.jpg"><img src="day2.jpg"></div>
+<button class="btn" onclick="next(7)">Next</button>
+</section>
+
+<section id="s7">
+<h2>Chapter 7 — The Promise</h2>
+<p class="type" data-text="It was one of those mornings we had planned beforehand.
+
+We decided that we would meet as soon as we arrived at college,
+and if time allowed,
+I would put the ring on you right then.
+
+And yes —
+we arrived on time.
+
+We met at Chai Garam,
+and it was empty.
+You sat on the chair,
+and in that quiet moment,
+I got on my knees
+and put the ring on your finger.
+
+Before that, I said —
+“Baby, I’ll love you forever.
+We’ll achieve our dreams
+and build our future together.”
+
+You were so happy seeing the ring.
+
+After that,
+I showed you the golden ‘S’ initial pendant
+and put it on you,
+then showed you the earrings
+and the other pendant too.
+
+Your eyes were shining.
+You were truly the happiest.
+
+And seeing you this happy,
+I became the happiest man in the universe.
+
+I LOVE YOU MY BABY 💖💖"></p>
+<button class="btn" onclick="next(8)">Next</button>
+</section>
+
+<section id="s8">
+<h2>Chapter 8 — You</h2>
+<p class="type" data-text="This chapter is about how my most precious love
+grew with each passing day.
+
+With every day I saw you,
+your spells grew stronger, baby,
+and each day you became more beautiful,
+and I fell in love even more.
+
+You simply walked,
+and I was mesmerized.
+You looked at me with those eyes,
+and my heart melted in that instant,
+and it was really hard to get it back from all that simping —
+and somehow, it only grew more and more.
+
+Every time I said,
+“Baby, you are growing more beautiful,
+and I am beyond simping now,”
+you smiled and said,
+“Pagal.”
+
+And baby,
+your voice while saying it
+still rings in my ears.
+
+I am captivated by your pure beauty,
+my love ❤️."></p>
+<button class="btn" onclick="next(9)">Next</button>
+</section>
+
+<section id="s9">
+<h2>Chapter 9 — 21st October</h2>
+<p class="type" data-text="It was finally the most awaited day of the year —
+21st October.
+
+The day my precious life,
+my baby,
+was born.
+The day the world received
+its most beautiful existence —
+the purest,
+the most beautiful,
+and the most divine.
+
+This day was planned with so much love.
+
+We went out and booked a private hut
+and started our celebration, baby.
+
+Once again,
+we matched our fits.
+Both of us in black.
+Me wearing a black shirt,
+and baby,
+you wearing a beautiful tube top —
+one that became the most beautiful
+simply because you wore it.
+
+We reached there,
+you changed into the top,
+and then we ordered drinks and food.
+We ate,
+laughed,
+and stayed in our own little world.
+
+But the moment that stays with me the most
+was when you were reading the cards —
+the 19 handmade cards.
+
+I looked into your eyes,
+and they were filled with pure emotion.
+They said everything without words —
+that you were happy
+and that you just wanted that moment
+to last a little longer.
+
+Then you held my face
+and kissed me.
+
+That was our first kiss.
+
+After that,
+we kissed many times,
+clicked countless pictures,
+and through the entire time, baby,
+we only wished for one thing —
+for time to slow down.
+
+When you blew the candle
+and cut the cake,
+I felt so proud and so happy
+that we celebrated you
+and welcomed 19 together.
+
+That day,
+my baby turned 19 —
+our 19.
+
+The bouquet brought that smile back on your face,
+and baby,
+all I want is to hold onto these moments
+and celebrate many more like this.
+
+The next birthday
+waits with even more beautiful surprises."></p>
+<div class="images"><img src="bday1.jpg"><img src="bday2.jpg"></div>
+<button class="btn" onclick="next(10)">Next</button>
+</section>
+
+<section id="s10">
+<h2>Chapter 10 — Proud</h2>
+<p class="type" data-text="It was our last day of college,
+and the lecture was Law and Media.
+
+Sir called upon a few selected students,
+and we were among them.
+
+First,
+he called you.
+
+You went up confidently
+and spoke so beautifully
+that even sir couldn’t help but smile —
+earning you a little nazar.
+
+Then,
+sir called me.
+
+At the end,
+he asked me,
+“How are your friends?”
+
+And baby,
+we both knew
+he was talking about you.
+
+I smiled and said,
+“They are the best people I know.”
+
+Before anything else could happen,
+I heard it —
+your voice.
+
+The loudest,
+most heartfelt,
+“Thank you.”
+
+You started clapping,
+and everyone in the class looked at you.
+
+And in that moment,
+I stood there,
+smiling like an idiot,
+filled with a sudden surge of happiness —
+because my baby
+was proud of me."></p>
+<button class="btn" onclick="next(11)">Final</button>
+</section>
+
+<section id="s11">
+<h2>Always. Forever. Us.</h2>
+<p class="type" data-text="As this year comes to an end,
+I want you to know one thing clearly, baby —
+we are not ending anything.
+We are only beginning.
+
+In the coming days,
+we will love each other even more.
+We will explore new things,
+create deeper memories,
+and grow into the people
+we always imagined becoming.
+
+I promise to keep you the happiest,
+to stand by you,
+to make you proud,
+and to always choose you —
+in every situation,
+in every season.
+
+This year, 2026,
+we will make it.
+We will rise.
+We will achieve what we once only dreamed of.
+And through every high and every low,
+we will celebrate each moment
+with more love,
+more joy,
+and more togetherness.
+
+I wish for us to grow stronger,
+to feel safer in each other’s arms,
+and to keep finding happiness —
+side by side.
+
+The future we imagined…
+we are walking toward it.
+Together.
+
+Always.
+Forever.
+Us."></p>
+</section>
+
+<script>
+let index=0;let typing=false;
+function typeText(section){
+ const el=section.querySelector('.type');
+ if(!el||el.dataset.done)return;
+ const text=el.dataset.text;
+ el.textContent='';
+ let i=0;
+ typing=true;
+ const t=setInterval(()=>{
+  el.textContent+=text.charAt(i);
+  i++;
+  if(i>=text.length){clearInterval(t);el.dataset.done=true;typing=false;}
+ },25);
+}
+function next(n){
+ if(typing)return;
+ document.querySelectorAll('section').forEach(s=>s.classList.remove('active'));
+ const sec=document.getElementById('s'+n);
+ sec.classList.add('active');
+ typeText(sec);
+ window.scrollTo({top:0});
+}
+document.addEventListener('click',()=>{
+ const m=document.getElementById('music');
+ if(m.paused)m.play();
+},{once:true});
+document.querySelectorAll('section').forEach(s=>typeText(s));
+for(let i=0;i<40;i++){
+ const snow=document.createElement('div');
+ snow.className='snowflake';
+ snow.textContent='❄';
+ snow.style.left=Math.random()*100+'vw';
+ snow.style.animationDuration=8+Math.random()*12+'s';
+ snow.style.fontSize=10+Math.random()*14+'px';
+ document.body.appendChild(snow);
+}
+</script>
+</body>
+</html>
